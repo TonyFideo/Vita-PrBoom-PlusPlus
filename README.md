@@ -1,4 +1,6 @@
-## Vita-PrBoom++ research repo (PrBoom+ 2.6.66 for the PSVITA with extra enhancements)
+## Vita-PrBoom++ (PrBoom+ 2.6.66 for the PSVITA with extra enhancements)
+Notice: Repo is on a "maintenance mode" (only getting QoL features and bug fixes) as this was forked to learn the vita development enviroment and the basics for a newer sourceport release (DSDA-Doom, WIP).
+
 -Gyro support
 
 -Keyboard pop up when selecting options
@@ -8,27 +10,16 @@
 -Updated VitaGL to the latest version
 
 
-## Control setup (customizable)
--Left/Right sticks = Move/Look
-
--R trigger = Shoot
-
--L trigger = Use
-
--Circle = Change weapon (up)
-
--Square = Change weapon (down)
-
--Start = Menu
-
--Select = Map
-
 ## Thanks to
 -fgsfdsfgs (Original repo author).
 
 -Rinnegatamante (VitaGL developer).
 
+
+
 ## Original ReadMe file:
+
+
 
 ## Building the Vita port
 ### Requirements
